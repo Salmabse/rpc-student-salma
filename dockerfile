@@ -14,4 +14,4 @@ COPY server.py .
 EXPOSE 8080
 
 # Run uvicorn to serve the FastAPI app
-CMD ["uvicorn", "server:app", "--host", "0.0.0.0", "--port", "8080"]
+CMD ["uvicorn", "server:app", "--host", "0.0.0.0", "--port", "8080", "--workers", "1"]
